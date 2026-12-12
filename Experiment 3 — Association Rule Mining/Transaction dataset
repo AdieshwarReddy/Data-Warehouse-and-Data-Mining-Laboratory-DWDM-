@@ -1,0 +1,15 @@
+Transaction	Items purchased
+T1	Bread, Milk, Butter
+T2	Bread, Butter
+T3	Milk, Eggs
+T4	Bread, Milk, Butter
+T5	Bread, Eggs
+T6	Milk, Butter
+T7	Bread, Milk, Butter, Eggs
+T8	Bread, Butter
+T9	Milk, Eggs, Tea
+T10	Bread, Milk, Tea
+
+Total transactions: 10
+
+Unique products: 5
