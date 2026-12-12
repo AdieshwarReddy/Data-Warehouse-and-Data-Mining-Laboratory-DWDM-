@@ -1,0 +1,17 @@
+Student_ID,Name,Age,Gender,Department,Marks,Attendance
+101,Aarav,20,Male,CSE,85,92
+102,Ananya,19,Female,AIML,90,95
+103,Rahul,21,Male,IT,78,85
+104,Priya,,Female,CSE,88,90
+105,Kiran,20,Male,AIML,,82
+106,Sneha,19,Female,IT,92,
+107,Vikram,22,Male,CSE,65,75
+108,Meera,20,,AIML,87,93
+109,Arjun,21,Male,,72,80
+110,Divya,19,Female,IT,95,98
+111,Rohan,75,Male,CSE,55,70
+112,Kavya,20,Female,AIML,89,94
+113,Aditya,21,male,cse,76,84
+114,Ishita,19,female,aiml,91,96
+115,Sanjay,20,Male,IT,58,78
+102,Ananya,19,Female,AIML,90,95
