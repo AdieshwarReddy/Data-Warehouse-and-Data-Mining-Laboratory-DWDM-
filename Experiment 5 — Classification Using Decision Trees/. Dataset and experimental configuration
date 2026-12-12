@@ -1,0 +1,14 @@
+Parameter	Value
+Dataset	Iris
+Total samples	150
+Training samples	120
+Testing samples	30
+Features	4
+Classes	3
+Training samples per class	40
+Testing samples per class	10
+Random state	42
+Cross-validation	5-fold stratified
+Splitting criteria	Gini and entropy
+
+The dataset is built into Scikit-learn, so no external CSV download is required.
