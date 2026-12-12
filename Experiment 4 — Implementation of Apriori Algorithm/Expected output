@@ -1,0 +1,77 @@
+Transactions9
+
+Frequent itemsets13
+
+Association rules8
+
+Maximal frequent itemsets3
+
+
+A. Candidate generation statistics
+Level	Generated	Subset pruned	Evaluated	Frequent
+1	5	0	5	5
+2	10	0	10	6
+3	4	2	2	2
+4	1	1	0	0
+Total	20	3	17	13
+
+
+
+B. Association rules
+Rule	Support	Confidence	Lift
+I5 → I1, I2	0.2222	1.0000	2.2500
+I1, I5 → I2	0.2222	1.0000	1.2857
+I2, I5 → I1	0.2222	1.0000	1.5000
+I5 → I1	0.2222	1.0000	1.5000
+I5 → I2	0.2222	1.0000	1.2857
+I4 → I2	0.2222	1.0000	1.2857
+I1 → I2	0.4444	0.6667	0.8571
+I1 → I3	0.4444	0.6667	1.0000
+I3 → I1	0.4444	0.6667	1.0000
+I3 → I2	0.4444	0.6667	0.8571
+
+Correction: There are actually 10 association rules at the specified confidence threshold, not eight. The verification assertion in the Python file should therefore be:
+assert len(rules) == 10
+
+
+
+Replace the corresponding assertion before running.
+C. Manual association rule calculation
+Consider the rule:
+\[
+I5\rightarrow\{I1,I2\}
+\]
+
+Support:
+\[
+\frac{2}{9}=0.2222
+\]
+
+Confidence:
+\[
+\frac{2}{2}=1.0
+\]
+
+Lift:
+\[
+\frac{1}{4/9}=2.25
+\]
+
+This rule has 100% confidence within the supplied dataset. However, it is based on only two transactions containing I5, so it should not be treated as a reliable prediction of future purchasing behavior.
+D. Maximal frequent itemsets
+Itemset	Support count
+I2, I4	2
+I1, I2, I3	2
+I1, I2, I5	2
+
+E. Closed frequent itemsets
+Itemset	Support count
+I1	6
+I2	7
+I3	6
+I1, I2	4
+I1, I3	4
+I2, I3	4
+I2, I4	2
+I1, I2, I3	2
+I1, I2, I5	2
