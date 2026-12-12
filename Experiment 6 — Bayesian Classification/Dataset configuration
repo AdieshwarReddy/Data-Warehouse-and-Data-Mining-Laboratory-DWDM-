@@ -1,0 +1,11 @@
+Parameter	Value
+Dataset	Wine recognition
+Total observations	178
+Numerical features	13
+Classes	3
+Training observations	142
+Testing observations	36
+Random state	42
+Models	Manual Gaussian NB and Scikit-learn GaussianNB
+
+The dataset is built into Scikit-learn. No external dataset download is required.
