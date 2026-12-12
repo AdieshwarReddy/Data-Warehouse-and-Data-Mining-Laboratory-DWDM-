@@ -1,0 +1,99 @@
+Encoded transaction dataset
+Transaction	Bread	Butter	Eggs	Milk	Tea
+T1	1	1	0	1	0
+T2	1	1	0	0	0
+T3	0	0	1	1	0
+T4	1	1	0	1	0
+T5	1	0	1	0	0
+T6	0	1	0	1	0
+T7	1	1	1	1	0
+T8	1	1	0	0	0
+T9	0	0	1	1	1
+T10	1	0	0	1	1
+
+
+C. Frequent itemsets
+Minimum support = 0.30.
+Itemset	Count	Support
+Bread	7	0.70
+Milk	7	0.70
+Butter	6	0.60
+Eggs	4	0.40
+Bread, Butter	5	0.50
+Bread, Milk	4	0.40
+Butter, Milk	4	0.40
+Eggs, Milk	3	0.30
+Bread, Butter, Milk	3	0.30
+
+Tea is excluded because its support is 0.20, which is below the minimum support threshold.
+D. Generated association rules
+Minimum confidence = 0.60.
+Association rule	Support	Confidence	Lift
+Bread, Milk → Butter	0.30	0.7500	1.2500
+Butter → Bread	0.50	0.8333	1.1905
+Bread → Butter	0.50	0.7143	1.1905
+Butter, Milk → Bread	0.30	0.7500	1.0714
+Eggs → Milk	0.30	0.7500	1.0714
+Butter → Milk	0.40	0.6667	0.9524
+Bread, Butter → Milk	0.30	0.6000	0.8571
+
+
+
+F. Manual rule calculation
+Consider:
+\[
+Bread \rightarrow Butter
+\]
+
+Support:
+\[
+\frac{5}{10}=0.50
+\]
+
+Confidence:
+\[
+\frac{0.50}{0.70}=0.7143
+\]
+
+Lift:
+\[
+\frac{0.7143}{0.60}=1.1905
+\]
+
+Leverage:
+\[
+0.50-(0.70\times0.60)=0.08
+\]
+
+Conviction:
+\[
+\frac{1-0.60}{1-0.7142857}=1.40
+\]
+
+Expected console output:
+MANUAL ASSOCIATION RULE CALCULATION
+
+Rule: Bread -> Butter
+
+Antecedent Support: 0.7000
+Consequent Support: 0.6000
+Rule Support: 0.5000
+Confidence: 0.7143
+Lift: 1.1905
+Leverage: 0.0800
+Conviction: 1.4000
+
+
+G. Experiment summary
+Transactions: 10
+Unique Items: 5
+Minimum Support: 0.30
+Minimum Confidence: 0.60
+Frequent Itemsets: 9
+Association Rules: 7
+Positive Rules: 5
+
+Highest Lift Rule: Bread, Milk -> Butter
+Highest Lift: 1.2500
+
+Association rule mining completed.
