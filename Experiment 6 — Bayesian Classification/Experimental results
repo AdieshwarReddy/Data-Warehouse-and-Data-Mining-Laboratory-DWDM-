@@ -1,0 +1,95 @@
+I executed the reference Scikit-learn GaussianNB model with the specified Wine dataset and train-test split to verify its actual classification performance.
+Training accuracy97.89%
+139/142 correct
+Testing accuracy97.22%
+35/36 correct
+Correct test predictions35
+
+Incorrect test predictions1
+
+
+A. Dataset distribution
+
+
+Training samples
+
+Testing samples
+
+
+015304560Class 0Class 1Class 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+B. Prior probabilities
+Class	Training samples	Prior probability
+Class 0	47	0.330986
+Class 1	57	0.401408
+Class 2	38	0.267606
+Total	142	1.000000
+
+
+
+Class 0
+
+Class 1
+
+Class 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+C. Confusion matrix
+
+One Class 1 observation was incorrectly classified as Class 0. All Class 0 and Class 2 observations were classified correctly.
+D. Classification report
+Class	Precision	Recall	F1-score	Support
+Class 0	0.92	1.00	0.96	12
+Class 1	1.00	0.93	0.96	14
+Class 2	1.00	1.00	1.00	10
+Macro average	0.97	0.98	0.97	36
+Weighted average	0.97	0.97	0.97	36
+
+E. Sample prediction
+The first observation in the Wine dataset is used to demonstrate classification.
+Feature	Value
+Alcohol	14.23
+Malic acid	1.71
+Ash	2.43
+Alcalinity of ash	15.60
+Magnesium	127.00
+Total phenols	2.80
+Flavanoids	3.06
+Nonflavanoid phenols	0.28
+Proanthocyanins	2.29
+Color intensity	5.64
+Hue	1.04
+OD280/OD315	3.92
+Proline	1065.00
+
+Predicted class: Class 0
+
+The reference model assigns nearly all posterior probability to Class 0. This does not imply absolute certainty or independently validated probability calibration.
