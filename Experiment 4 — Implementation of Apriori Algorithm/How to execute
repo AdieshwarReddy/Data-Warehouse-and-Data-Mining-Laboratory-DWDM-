@@ -1,0 +1,15 @@
+How to execute
+pip install -r requirements.txt
+
+cd 04_Apriori_Algorithm
+
+python AprioriAlgorithm.py
+
+
+Alternatively:
+pip install pandas matplotlib
+
+python AprioriAlgorithm.py
+
+
+The core Apriori algorithm does not depend on MLxtend or Scikit-learn. Pandas and Matplotlib are used only for reporting and visualization.
