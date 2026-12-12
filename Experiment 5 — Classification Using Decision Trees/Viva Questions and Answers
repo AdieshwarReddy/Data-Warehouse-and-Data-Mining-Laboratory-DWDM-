@@ -1,0 +1,241 @@
+## Experiment 5: Classification Using Decision Trees
+
+**Q1. What is classification?**
+
+Ans: A supervised learning task that assigns input samples to predefined categories.
+
+**Q2. What is a decision tree?**
+
+Ans: A supervised learning algorithm that makes predictions using a hierarchical structure of decision rules.
+
+**Q3. Is a decision tree supervised or unsupervised?**
+
+Ans: Supervised learning.
+
+**Q4. Can decision trees perform regression?**
+
+Ans: Yes. Decision trees can perform both classification and regression.
+
+**Q5. What is a root node?**
+
+Ans: The topmost node representing the entire training dataset.
+
+**Q6. What is an internal node?**
+
+Ans: A node representing a decision based on a feature and splitting condition.
+
+**Q7. What is a leaf node?**
+
+Ans: A terminal node representing a predicted class or numerical value.
+
+**Q8. What is a branch?**
+
+Ans: A connection representing the outcome of a decision condition.
+
+**Q9. What is splitting?**
+
+Ans: Dividing a dataset into smaller subsets according to a decision condition.
+
+**Q10. What is recursive partitioning?**
+
+Ans: Repeatedly dividing data into smaller subsets to construct a decision tree.
+
+**Q11. What is entropy?**
+
+Ans: A measure of uncertainty or impurity in a dataset.
+
+**Q12. What is the entropy formula?**
+
+Ans: Entropy = -sum(p_i * log2(p_i)).
+
+**Q13. What is the entropy of a pure node?**
+
+Ans: Zero.
+
+**Q14. What is the maximum entropy for binary classification?**
+
+Ans: One, when both classes have equal probabilities.
+
+**Q15. What is information gain?**
+
+Ans: The reduction in entropy obtained after splitting a dataset.
+
+**Q16. What is the information gain formula?**
+
+Ans: Parent entropy minus the weighted entropy of child nodes.
+
+**Q17. What is Gini impurity?**
+
+Ans: A measure of class impurity based on class probabilities.
+
+**Q18. What is the Gini impurity formula?**
+
+Ans: Gini = 1 - sum(p_i squared).
+
+**Q19. What is the Gini impurity of a pure node?**
+
+Ans: Zero.
+
+**Q20. What is the maximum Gini impurity for two classes?**
+
+Ans: 0.5.
+
+**Q21. What is the difference between entropy and Gini impurity?**
+
+Ans: Entropy uses logarithmic probabilities, whereas Gini impurity uses squared probabilities.
+
+**Q22. What is ID3?**
+
+Ans: Iterative Dichotomiser 3, a decision tree algorithm using information gain.
+
+**Q23. What is C4.5?**
+
+Ans: An extension of ID3 that supports continuous attributes and uses gain ratio.
+
+**Q24. What is CART?**
+
+Ans: Classification and Regression Trees, a method for constructing binary decision trees.
+
+**Q25. Does criterion="entropy" make a Scikit-learn decision tree identical to ID3?**
+
+Ans: No. Scikit-learn still uses a CART-style binary tree construction approach.
+
+**Q26. What is gain ratio?**
+
+Ans: Information gain divided by the intrinsic information of a split, when the denominator is nonzero.
+
+**Q27. What is overfitting?**
+
+Ans: Learning training-specific patterns that do not generalize effectively to unseen data.
+
+**Q28. Why are decision trees susceptible to overfitting?**
+
+Ans: Unrestricted trees can grow deeply and learn noise or highly specific training patterns.
+
+**Q29. What is underfitting?**
+
+Ans: A model's inability to capture important patterns because of insufficient complexity or learning.
+
+**Q30. What is pruning?**
+
+Ans: Reducing unnecessary tree complexity to improve generalization.
+
+**Q31. What is pre-pruning?**
+
+Ans: Restricting tree growth during training using conditions such as maximum depth.
+
+**Q32. What is post-pruning?**
+
+Ans: Removing unnecessary branches after a tree has been grown.
+
+**Q33. What is max_depth?**
+
+Ans: A hyperparameter limiting the maximum depth of a decision tree.
+
+**Q34. What is min_samples_split?**
+
+Ans: The minimum number of samples required for an internal node to be eligible for splitting.
+
+**Q35. What is min_samples_leaf?**
+
+Ans: The minimum number of samples required in a leaf node.
+
+**Q36. What is ccp_alpha?**
+
+Ans: A hyperparameter controlling minimal cost-complexity pruning.
+
+**Q37. Do decision trees require feature scaling?**
+
+Ans: Generally no, because their decisions are based on feature thresholds.
+
+**Q38. Can decision trees handle nonlinear relationships?**
+
+Ans: Yes. Recursive splitting can represent nonlinear decision boundaries.
+
+**Q39. What is feature importance?**
+
+Ans: A measure of the contribution of individual features to a fitted model.
+
+**Q40. How does Scikit-learn calculate decision tree feature importance?**
+
+Ans: Using normalized weighted impurity reductions associated with each feature.
+
+**Q41. What is a confusion matrix?**
+
+Ans: A table comparing actual class labels with predicted class labels.
+
+**Q42. What is classification accuracy?**
+
+Ans: The proportion of correctly classified samples.
+
+**Q43. What is precision?**
+
+Ans: TP / (TP + FP).
+
+**Q44. What is recall?**
+
+Ans: TP / (TP + FN).
+
+**Q45. What is the F1-score?**
+
+Ans: The harmonic mean of precision and recall.
+
+**Q46. What is macro averaging?**
+
+Ans: Calculating a metric independently for each class and taking their unweighted average.
+
+**Q47. What is cross-validation?**
+
+Ans: A model evaluation technique that repeatedly divides data into training and validation subsets.
+
+**Q48. What is stratified cross-validation?**
+
+Ans: Cross-validation that approximately preserves class proportions in each fold.
+
+**Q49. Why should test data not be used for hyperparameter selection?**
+
+Ans: It can bias the final evaluation and produce an overly optimistic estimate of generalization.
+
+**Q50. Which dataset is used in this experiment?**
+
+Ans: The Iris dataset.
+
+**Q51. How many samples are present in the Iris dataset?**
+
+Ans: 150 samples.
+
+**Q52. How many features are present in the Iris dataset?**
+
+Ans: Four features: sepal length, sepal width, petal length and petal width.
+
+**Q53. How many target classes are present?**
+
+Ans: Three classes: Setosa, Versicolor and Virginica.
+
+**Q54. How many samples are used for training and testing?**
+
+Ans: 120 training samples and 30 testing samples.
+
+**Q55. What accuracy is achieved by the unrestricted Gini model?**
+
+Ans: 93.33 percent for the specified dataset split.
+
+**Q56. What accuracy is achieved by the unrestricted entropy model?**
+
+Ans: 93.33 percent for the specified dataset split.
+
+**Q57. What maximum depth is selected through cross-validation?**
+
+Ans: Three.
+
+**Q58. What test accuracy is achieved by the selected-depth model?**
+
+Ans: Approximately 96.67 percent.
+
+**Q59. What is the prediction complexity of a decision tree?**
+
+Ans: O(H) per sample, where H is the depth of the tree.
+
+**Q60. What is the main objective of this experiment?**
+
+Ans: To implement decision tree classification, compare splitting criteria, control tree complexity and evaluate classification performance.
