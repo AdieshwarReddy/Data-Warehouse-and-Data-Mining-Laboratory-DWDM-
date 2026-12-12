@@ -1,0 +1,241 @@
+## Experiment 3: Association Rule Mining
+
+**Q1. What is association rule mining?**
+
+Ans: A data mining technique used to discover relationships and co-occurrence patterns among items in datasets.
+
+**Q2. What is market basket analysis?**
+
+Ans: An analytical technique used to identify products that customers frequently purchase together.
+
+**Q3. Is association rule mining supervised or unsupervised?**
+
+Ans: It is generally an unsupervised data mining technique.
+
+**Q4. What is an item?**
+
+Ans: An individual product, attribute or object in a transactional dataset.
+
+**Q5. What is an itemset?**
+
+Ans: A collection of one or more items.
+
+**Q6. What is a transaction?**
+
+Ans: A collection of items associated with a single event, such as a customer purchase.
+
+**Q7. What is a transaction database?**
+
+Ans: A collection of individual transactions used for pattern discovery.
+
+**Q8. What is a frequent itemset?**
+
+Ans: An itemset whose support satisfies the specified minimum support threshold.
+
+**Q9. What is an infrequent itemset?**
+
+Ans: An itemset whose support is below the specified minimum support threshold.
+
+**Q10. What is an association rule?**
+
+Ans: An implication of the form X -> Y describing a statistical relationship between disjoint itemsets.
+
+**Q11. What is an antecedent?**
+
+Ans: The itemset appearing on the left-hand side of an association rule.
+
+**Q12. What is a consequent?**
+
+Ans: The itemset appearing on the right-hand side of an association rule.
+
+**Q13. Can an antecedent and consequent contain common items?**
+
+Ans: Standard association rules require the antecedent and consequent to be disjoint.
+
+**Q14. What is support count?**
+
+Ans: The number of transactions containing a specified itemset.
+
+**Q15. What is support?**
+
+Ans: The proportion of transactions containing a specified itemset.
+
+**Q16. What is the formula for support?**
+
+Ans: Support(X) = Count(X) / Total Transactions.
+
+**Q17. What is minimum support?**
+
+Ans: The minimum support value required for an itemset to be considered frequent.
+
+**Q18. What is confidence?**
+
+Ans: The proportion of transactions containing the antecedent that also contain the consequent.
+
+**Q19. What is the confidence formula?**
+
+Ans: Confidence(X -> Y) = Support(X union Y) / Support(X).
+
+**Q20. What is minimum confidence?**
+
+Ans: The minimum confidence value required for accepting an association rule.
+
+**Q21. Is confidence directional?**
+
+Ans: Yes. Confidence(X -> Y) can differ from Confidence(Y -> X).
+
+**Q22. What is lift?**
+
+Ans: A metric comparing observed itemset association with the expected association under independence.
+
+**Q23. What is the lift formula?**
+
+Ans: Lift(X -> Y) = Confidence(X -> Y) / Support(Y).
+
+**Q24. What does lift greater than one indicate?**
+
+Ans: Positive association in the observed dataset.
+
+**Q25. What does lift equal to one indicate?**
+
+Ans: The observed joint support equals the expected joint support under independence.
+
+**Q26. What does lift less than one indicate?**
+
+Ans: Negative association in the observed dataset.
+
+**Q27. Is lift symmetric?**
+
+Ans: Yes. Lift(X -> Y) equals Lift(Y -> X) when both are defined.
+
+**Q28. Does high confidence always indicate positive association?**
+
+Ans: No. The consequent may already be common, resulting in lift below or equal to one.
+
+**Q29. What is leverage?**
+
+Ans: The difference between observed joint support and expected joint support under independence.
+
+**Q30. What is the leverage formula?**
+
+Ans: Support(X union Y) - Support(X) * Support(Y).
+
+**Q31. What is conviction?**
+
+Ans: A measure comparing expected rule violations under independence with observed rule violations.
+
+**Q32. What is the conviction formula?**
+
+Ans: (1 - Support(Y)) / (1 - Confidence(X -> Y)).
+
+**Q33. When can conviction become infinite?**
+
+Ans: When confidence equals one and consequent support is below one.
+
+**Q34. What is the Apriori algorithm?**
+
+Ans: A frequent itemset mining algorithm based on candidate generation and downward-closure pruning.
+
+**Q35. What is the Apriori principle?**
+
+Ans: Every nonempty subset of a frequent itemset must also be frequent.
+
+**Q36. What is downward closure?**
+
+Ans: The property that an infrequent itemset cannot have a frequent superset.
+
+**Q37. What is candidate generation?**
+
+Ans: Constructing possible larger itemsets from previously discovered frequent itemsets.
+
+**Q38. What is pruning?**
+
+Ans: Eliminating candidates that cannot satisfy the required frequency conditions.
+
+**Q39. What is FP-Growth?**
+
+Ans: A frequent pattern mining algorithm using a compressed FP-tree structure rather than explicit Apriori-style candidate generation.
+
+**Q40. What is the ECLAT algorithm?**
+
+Ans: A frequent itemset mining algorithm using vertical transaction identifier sets and set intersections.
+
+**Q41. What is transaction encoding?**
+
+Ans: Converting transactions into a Boolean or binary representation indicating item presence.
+
+**Q42. Which library is used in this experiment?**
+
+Ans: MLxtend, along with Pandas, NumPy, Matplotlib and Seaborn.
+
+**Q43. What is TransactionEncoder?**
+
+Ans: An MLxtend utility that converts transactional item lists into Boolean arrays.
+
+**Q44. Which MLxtend function generates frequent itemsets?**
+
+Ans: apriori().
+
+**Q45. Which MLxtend function generates association rules?**
+
+Ans: association_rules().
+
+**Q46. What is the purpose of use_colnames=True?**
+
+Ans: To represent frequent itemsets using actual product names rather than column indices.
+
+**Q47. How many transactions are used in this experiment?**
+
+Ans: Ten transactions.
+
+**Q48. How many unique products are used?**
+
+Ans: Five products: Bread, Butter, Eggs, Milk and Tea.
+
+**Q49. What is the minimum support used?**
+
+Ans: 0.30 or 30 percent.
+
+**Q50. What is the minimum confidence used?**
+
+Ans: 0.60 or 60 percent.
+
+**Q51. What is the support of Bread?**
+
+Ans: 7/10 = 0.70.
+
+**Q52. What is the support of Bread and Butter together?**
+
+Ans: 5/10 = 0.50.
+
+**Q53. What is the confidence of Bread -> Butter?**
+
+Ans: 5/7 = approximately 0.7143.
+
+**Q54. What is the lift of Bread -> Butter?**
+
+Ans: Approximately 1.1905.
+
+**Q55. How many frequent itemsets are generated?**
+
+Ans: Nine frequent itemsets at minimum support 0.30.
+
+**Q56. How many association rules are generated?**
+
+Ans: Seven rules satisfy the minimum support and confidence thresholds.
+
+**Q57. How many positively associated rules are generated?**
+
+Ans: Five rules have lift greater than one.
+
+**Q58. Which rule has the highest lift?**
+
+Ans: Bread, Milk -> Butter, with lift equal to 1.25.
+
+**Q59. Does association imply causation?**
+
+Ans: No. Association identifies statistical relationships but does not establish cause and effect.
+
+**Q60. What is the main objective of this experiment?**
+
+Ans: To discover frequent itemsets and association rules from transactional data and evaluate them using support, confidence, lift and related metrics.
