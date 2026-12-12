@@ -1,0 +1,12 @@
+Experimental configuration
+Parameter	K-Means	Fuzzy C-Means
+Dataset	Iris	Iris
+Observations	150	150
+Features	4	4
+Clusters	3	3
+Standardization	Yes	Yes
+Random seed	42	42
+Maximum iterations	300	1000
+Fuzziness parameter	—	2.0
+Visualization	PCA	PCA
+Evaluation	Silhouette, ARI, NMI	Silhouette, ARI, NMI, FPC
