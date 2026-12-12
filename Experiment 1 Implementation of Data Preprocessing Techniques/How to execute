@@ -1,0 +1,5 @@
+pip install -r requirements.txt
+
+cd 01_Data_Preprocessing
+
+python DataPreprocessing.py
