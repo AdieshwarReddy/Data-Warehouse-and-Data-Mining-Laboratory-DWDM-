@@ -1,0 +1,8 @@
+pip install -r requirements.txt
+
+cd 03_Association_Rule_Mining
+
+python AssociationRuleMining.py
+
+Alternatively, install only the dependencies required for this experiment.
+pip install numpy pandas mlxtend matplotlib seaborn
