@@ -1,0 +1,241 @@
+## Experiment 6: Bayesian Classification
+
+**Q1. What is Bayesian classification?**
+
+Ans: A probability-based classification approach that uses Bayes' theorem to predict target classes.
+
+**Q2. What is Bayes' theorem?**
+
+Ans: A mathematical theorem that updates the probability of an event using observed evidence.
+
+**Q3. What is the formula for Bayes' theorem?**
+
+Ans: P(A|B) = P(B|A) * P(A) / P(B).
+
+**Q4. What is conditional probability?**
+
+Ans: The probability of an event occurring given that another event has occurred.
+
+**Q5. What is prior probability?**
+
+Ans: The probability of a class before considering observed evidence.
+
+**Q6. What is posterior probability?**
+
+Ans: The updated probability of a class after considering observed evidence.
+
+**Q7. What is likelihood?**
+
+Ans: The probability or probability density of observing data under a particular class or model.
+
+**Q8. What is evidence in Bayes' theorem?**
+
+Ans: The marginal probability or probability density of the observed data.
+
+**Q9. What is Naive Bayes?**
+
+Ans: A probabilistic classification algorithm based on Bayes' theorem and conditional independence.
+
+**Q10. Why is it called Naive Bayes?**
+
+Ans: Because it makes the simplifying assumption that features are conditionally independent given the class.
+
+**Q11. Is Naive Bayes supervised or unsupervised?**
+
+Ans: Supervised learning.
+
+**Q12. Can Naive Bayes perform multiclass classification?**
+
+Ans: Yes. It calculates a probability score for each possible class.
+
+**Q13. How does Naive Bayes select the predicted class?**
+
+Ans: By selecting the class with the highest posterior probability.
+
+**Q14. What is conditional independence?**
+
+Ans: Independence between variables when the value of another variable, such as the class, is known.
+
+**Q15. Is conditional independence always true in real datasets?**
+
+Ans: No. Real-world features may remain correlated within a class.
+
+**Q16. What are the main types of Naive Bayes?**
+
+Ans: Gaussian, Multinomial, Bernoulli and Categorical Naive Bayes.
+
+**Q17. What is Gaussian Naive Bayes?**
+
+Ans: A Naive Bayes classifier that models continuous features using Gaussian distributions within each class.
+
+**Q18. What is Multinomial Naive Bayes?**
+
+Ans: A classifier commonly used for nonnegative count features, such as word frequencies.
+
+**Q19. What is Bernoulli Naive Bayes?**
+
+Ans: A classifier designed for binary-valued features.
+
+**Q20. What is Categorical Naive Bayes?**
+
+Ans: A Naive Bayes classifier designed for discrete categorical features.
+
+**Q21. What is a Gaussian distribution?**
+
+Ans: A continuous probability distribution characterized by its mean and variance.
+
+**Q22. What is the mean?**
+
+Ans: The arithmetic average of a collection of numerical values.
+
+**Q23. What is variance?**
+
+Ans: A measure of the average squared deviation from the mean.
+
+**Q24. Why are class-specific means calculated?**
+
+Ans: Different classes may have different feature distributions.
+
+**Q25. Why are class-specific variances calculated?**
+
+Ans: To estimate the spread of each feature within each class.
+
+**Q26. What is variance smoothing?**
+
+Ans: Adding a small positive value to estimated variances to improve numerical stability.
+
+**Q27. What happens if a Gaussian feature has zero variance?**
+
+Ans: The Gaussian density calculation can become undefined without appropriate handling or smoothing.
+
+**Q28. What is numerical underflow?**
+
+Ans: A numerical condition where an extremely small nonzero value becomes unrepresentable and may round to zero.
+
+**Q29. Why are logarithms used in Naive Bayes?**
+
+Ans: To replace multiplication of small probabilities with addition of log probabilities.
+
+**Q30. What is joint log likelihood in Gaussian Naive Bayes?**
+
+Ans: The sum of the log class prior and class-conditional feature log densities.
+
+**Q31. What is the maximum a posteriori decision rule?**
+
+Ans: Selecting the class having the highest posterior probability.
+
+**Q32. Why can evidence be ignored when selecting the predicted class?**
+
+Ans: Because the evidence denominator is identical for all candidate classes.
+
+**Q33. What is the zero-frequency problem?**
+
+Ans: A problem where an unseen feature-category combination produces an estimated probability of zero.
+
+**Q34. What is Laplace smoothing?**
+
+Ans: Adding a positive pseudocount, commonly one, to frequency counts to avoid zero probabilities.
+
+**Q35. Is Laplace smoothing identical to Gaussian variance smoothing?**
+
+Ans: No. Laplace smoothing adjusts discrete counts, while variance smoothing adjusts numerical variance estimates.
+
+**Q36. Does Gaussian Naive Bayes require feature scaling?**
+
+Ans: Generally no, although preprocessing and smoothing can influence numerical behavior.
+
+**Q37. What is probability normalization?**
+
+Ans: Converting probability scores into probabilities that sum to one.
+
+**Q38. Why is the maximum log score subtracted before exponentiation?**
+
+Ans: To improve numerical stability during probability normalization.
+
+**Q39. What is a confusion matrix?**
+
+Ans: A table comparing actual class labels with predicted class labels.
+
+**Q40. What is accuracy?**
+
+Ans: The number of correct predictions divided by the total number of predictions.
+
+**Q41. What is precision?**
+
+Ans: TP / (TP + FP).
+
+**Q42. What is recall?**
+
+Ans: TP / (TP + FN).
+
+**Q43. What is the F1-score?**
+
+Ans: The harmonic mean of precision and recall.
+
+**Q44. What is macro averaging?**
+
+Ans: The unweighted average of a metric calculated independently for each class.
+
+**Q45. What is a stratified train-test split?**
+
+Ans: A split that approximately preserves the original class proportions.
+
+**Q46. Why is random_state used?**
+
+Ans: To make randomized operations reproducible.
+
+**Q47. Which dataset is used in this experiment?**
+
+Ans: The Wine recognition dataset.
+
+**Q48. How many observations are present in the Wine dataset?**
+
+Ans: 178 observations.
+
+**Q49. How many input features are present?**
+
+Ans: 13 numerical features.
+
+**Q50. How many target classes are present?**
+
+Ans: Three classes.
+
+**Q51. How many training and testing samples are used?**
+
+Ans: 142 training samples and 36 testing samples.
+
+**Q52. What is the prior probability of Class 0?**
+
+Ans: 47/142, approximately 0.330986.
+
+**Q53. What is the verified test accuracy of the reference GaussianNB model?**
+
+Ans: Approximately 97.22 percent.
+
+**Q54. How many test samples are correctly classified by the reference model?**
+
+Ans: 35 out of 36 samples.
+
+**Q55. How many test samples are incorrectly classified?**
+
+Ans: One sample.
+
+**Q56. What is the prediction complexity of Gaussian Naive Bayes?**
+
+Ans: O(C * D) per sample, where C is the number of classes and D is the number of features.
+
+**Q57. What are common applications of Naive Bayes?**
+
+Ans: Spam detection, document classification, sentiment analysis and pattern recognition.
+
+**Q58. What is the main limitation of Naive Bayes?**
+
+Ans: Its conditional independence assumption may not hold for real-world features.
+
+**Q59. Does a posterior probability close to one guarantee a correct prediction?**
+
+Ans: No. The model may be incorrect or poorly calibrated.
+
+**Q60. What is the main objective of this experiment?**
+
+Ans: To understand Bayesian classification and implement Gaussian Naive Bayes using both manual probability calculations and Scikit-learn.
