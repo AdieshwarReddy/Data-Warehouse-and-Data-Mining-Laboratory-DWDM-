@@ -12,3 +12,94 @@ Attendance    1
 
 Total Missing Values: 5
 Duplicate Records: 1
+
+
+Duplicate removal
+DUPLICATE REMOVAL
+
+Records Before: 16
+Records After: 15
+Duplicates Removed: 1
+
+
+Missing value treatment
+MISSING VALUE HANDLING
+
+Age: Filled 1 missing value using median 20.0
+Marks: Filled 1 missing value using median 86.0
+Attendance: Filled 1 missing value using median 87.5
+Gender: Filled 1 missing value using mode Male
+Department: Filled 1 missing value using mode AIML
+
+Remaining Missing Values: 0
+
+
+Department has a tie between AIML and CSE. The program selects the first mode returned by Pandas, which is AIML for this dataset.
+Outlier detection
+OUTLIER DETECTION USING IQR
+
+Q1: 19.5
+Q3: 21.0
+IQR: 1.5
+
+Lower Bound: 17.25
+Upper Bound: 23.25
+
+Potential Outliers: 1
+
+Detected Outlier:
+
+Student_ID: 111
+Name: Rohan
+Original Age: 75
+Treated Age: 23.25
+
+
+Label encoding
+Gender Mapping:
+
+Female -> 0
+Male -> 1
+
+Department Mapping:
+
+AIML -> 0
+CSE -> 1
+IT -> 2
+
+
+Final preprocessing summary
+Records16 → 15
+
+Missing values5 → 0
+
+Duplicates1 → 0
+
+
+Metric	Before	Expected after
+Total records	16	15
+Missing values	5	0
+Duplicate records	1	0
+Columns in final dataset	7	11
+
+Generated output folder
+
+outputs/
+├── cleaned_data.csv
+├── imputation_summary.csv
+├── detected_outliers.csv
+├── outlier_summary.csv
+├── normalized_data.csv
+├── standardized_data.csv
+├── label_encoded_data.csv
+├── encoding_mappings.csv
+├── one_hot_encoded_data.csv
+├── discretized_data.csv
+├── final_preprocessed_data.csv
+├── preprocessing_summary.csv
+├── missing_values_comparison.png
+├── outlier_comparison.png
+├── age_scaling.png
+├── marks_scaling.png
+├── attendance_scaling.png
+└── correlation_heatmap.png
