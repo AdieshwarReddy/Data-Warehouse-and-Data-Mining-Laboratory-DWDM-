@@ -1,0 +1,241 @@
+## Experiment 2: Data Warehouse Implementation
+
+**Q1. What is a data warehouse?**
+
+Ans: A centralized repository of integrated historical data designed for analytical processing and decision-making.
+
+**Q2. What are the four major characteristics of a data warehouse?**
+
+Ans: Subject-oriented, integrated, time-variant and non-volatile.
+
+**Q3. What is meant by subject-oriented data?**
+
+Ans: Data organized around major business subjects such as sales, customers and products.
+
+**Q4. What is meant by integrated data?**
+
+Ans: Data collected from multiple sources and converted into a consistent representation.
+
+**Q5. What is meant by time-variant data?**
+
+Ans: Data that maintains historical information across different time periods.
+
+**Q6. What is meant by non-volatile data?**
+
+Ans: Data that is generally stable and primarily accessed for analytical purposes rather than frequent operational updates.
+
+**Q7. What is ETL?**
+
+Ans: Extract, Transform and Load.
+
+**Q8. What is data extraction?**
+
+Ans: Collecting data from one or more source systems.
+
+**Q9. What is data transformation?**
+
+Ans: Cleaning, validating and converting source data into a suitable target representation.
+
+**Q10. What is data loading?**
+
+Ans: Inserting transformed data into the target database or warehouse.
+
+**Q11. What is a staging area?**
+
+Ans: An intermediate storage or processing area used before loading data into a warehouse.
+
+**Q12. What is OLTP?**
+
+Ans: Online Transaction Processing, used for routine operational transactions.
+
+**Q13. What is OLAP?**
+
+Ans: Online Analytical Processing, used for multidimensional data analysis.
+
+**Q14. What is the difference between OLTP and OLAP?**
+
+Ans: OLTP handles operational transactions, while OLAP supports analytical queries and historical reporting.
+
+**Q15. What is a data warehouse schema?**
+
+Ans: The logical structure defining warehouse tables and their relationships.
+
+**Q16. What are the major data warehouse schemas?**
+
+Ans: Star schema, snowflake schema and fact constellation schema.
+
+**Q17. What is a star schema?**
+
+Ans: A schema containing a central fact table directly connected to dimension tables.
+
+**Q18. What is a snowflake schema?**
+
+Ans: A dimensional schema in which dimension tables are further normalized into related tables.
+
+**Q19. What is a fact constellation schema?**
+
+Ans: A schema containing multiple fact tables that share dimension tables.
+
+**Q20. What is a galaxy schema?**
+
+Ans: Another name for a fact constellation schema.
+
+**Q21. What is a fact table?**
+
+Ans: A table containing measurable business events and references to dimension tables.
+
+**Q22. What is a dimension table?**
+
+Ans: A table containing descriptive attributes that provide context for business facts.
+
+**Q23. What is a measure?**
+
+Ans: A numerical value used for analytical calculations, such as sales revenue or quantity.
+
+**Q24. What is a warehouse grain?**
+
+Ans: The level of detail represented by one fact table record.
+
+**Q25. What is the grain of this experiment's fact table?**
+
+Ans: One retail sales transaction line for a product, customer, location and date.
+
+**Q26. What is a primary key?**
+
+Ans: A key that uniquely identifies each record in a table.
+
+**Q27. What is a foreign key?**
+
+Ans: A key that references a key in another table.
+
+**Q28. What is a surrogate key?**
+
+Ans: An artificial identifier assigned independently of a record's original business attributes.
+
+**Q29. What is referential integrity?**
+
+Ans: A property ensuring that foreign key references correspond to valid referenced records.
+
+**Q30. What is a data mart?**
+
+Ans: A data repository focused on a particular department or business subject.
+
+**Q31. What is a data cube?**
+
+Ans: A multidimensional representation of data used for analytical operations.
+
+**Q32. What are dimensions in a data cube?**
+
+Ans: Descriptive analytical axes such as time, product and location.
+
+**Q33. What are the major OLAP operations?**
+
+Ans: Roll-up, drill-down, slice, dice and pivot.
+
+**Q34. What is roll-up?**
+
+Ans: Aggregating detailed data into a higher level of a hierarchy.
+
+**Q35. Give an example of roll-up.**
+
+Ans: Combining monthly sales into quarterly or yearly sales totals.
+
+**Q36. What is drill-down?**
+
+Ans: Moving from summarized data to more detailed information.
+
+**Q37. Give an example of drill-down.**
+
+Ans: Examining monthly sales within a yearly sales report.
+
+**Q38. What is a slice operation?**
+
+Ans: Selecting a single value of one dimension from multidimensional data.
+
+**Q39. Give an example of slice.**
+
+Ans: Selecting sales records for the year 2025.
+
+**Q40. What is a dice operation?**
+
+Ans: Selecting a subset of data using conditions across multiple dimensions.
+
+**Q41. Give an example of dice.**
+
+Ans: Selecting Electronics sales in Hyderabad and Bengaluru during 2025.
+
+**Q42. What is a pivot operation?**
+
+Ans: Reorienting the presentation of multidimensional data for analysis.
+
+**Q43. What is an additive measure?**
+
+Ans: A measure that can be meaningfully summed across relevant dimensions.
+
+**Q44. Give an example of an additive measure.**
+
+Ans: Sales revenue.
+
+**Q45. What is a semi-additive measure?**
+
+Ans: A measure that can be summed across some dimensions but not all dimensions.
+
+**Q46. What is a non-additive measure?**
+
+Ans: A measure that generally cannot be meaningfully summed, such as a ratio or unit price.
+
+**Q47. Which database is used in this experiment?**
+
+Ans: SQLite.
+
+**Q48. What is SQLite?**
+
+Ans: A lightweight embedded relational database engine that stores databases in local files.
+
+**Q49. Which Python module is used to connect to SQLite?**
+
+Ans: The sqlite3 standard library module.
+
+**Q50. How many dimension tables are implemented in this experiment?**
+
+Ans: Four dimension tables.
+
+**Q51. Name the dimension tables used in this experiment.**
+
+Ans: dim_date, dim_product, dim_customer and dim_location.
+
+**Q52. What is the fact table used in this experiment?**
+
+Ans: fact_sales.
+
+**Q53. How is sales amount calculated?**
+
+Ans: Quantity multiplied by unit price.
+
+**Q54. What is the purpose of the SQL GROUP BY clause?**
+
+Ans: To group rows according to selected attributes for aggregate calculations.
+
+**Q55. What is the purpose of the SQL SUM function?**
+
+Ans: To calculate the sum of numerical values.
+
+**Q56. What is a database view?**
+
+Ans: A named query that presents data from one or more underlying tables.
+
+**Q57. What is a database index?**
+
+Ans: A data structure that can improve the performance of selected data retrieval operations.
+
+**Q58. What is the purpose of PRAGMA foreign_keys = ON in SQLite?**
+
+Ans: To enable foreign key constraint enforcement for the current database connection.
+
+**Q59. What are the applications of data warehousing?**
+
+Ans: Business intelligence, financial reporting, sales analysis, customer analytics and strategic decision-making.
+
+**Q60. What is the main objective of this experiment?**
+
+Ans: To implement a data warehouse using a star schema, perform ETL processing and demonstrate OLAP operations using SQL and Python.
