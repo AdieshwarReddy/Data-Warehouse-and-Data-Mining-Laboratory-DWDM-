@@ -1,0 +1,26 @@
+=================================================================
+RETAIL SALES DATA WAREHOUSE
+=================================================================
+
+ETL - EXTRACTION
+
+Extracted Records: 17
+
+ETL - TRANSFORMATION
+
+Duplicate Records Removed: 1
+Valid Records: 16
+Total Sales Amount: 840000
+
+WAREHOUSE SCHEMA CREATION
+
+Date dimension created.
+Product dimension created.
+Customer dimension created.
+Location dimension created.
+Sales fact table created.
+Analytical view created.
+
+ETL - LOADING
+
+Records loaded successfully.
