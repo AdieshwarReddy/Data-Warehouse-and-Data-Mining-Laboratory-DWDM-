@@ -1,0 +1,241 @@
+## Experiment 1: Data Preprocessing Techniques
+
+**Q1. What is data preprocessing?**
+
+Ans: Preparing raw data for analysis by cleaning, transforming and organizing it.
+
+**Q2. Why is data preprocessing important?**
+
+Ans: It improves data quality and helps produce more reliable analytical and machine learning results.
+
+**Q3. What are the major data preprocessing techniques?**
+
+Ans: Data cleaning, integration, transformation, reduction and discretization.
+
+**Q4. What is data cleaning?**
+
+Ans: Identifying and handling incorrect, incomplete, inconsistent or duplicate data.
+
+**Q5. What is dirty data?**
+
+Ans: Data containing errors, missing values, inconsistencies, noise or duplicate records.
+
+**Q6. What is a missing value?**
+
+Ans: An observation for which an expected attribute value is unavailable.
+
+**Q7. What does NaN represent?**
+
+Ans: Not a Number, commonly used to represent missing numerical values.
+
+**Q8. How do you identify missing values using Pandas?**
+
+Ans: Using isna() or isnull().
+
+**Q9. How do you count missing values in each column?**
+
+Ans: Using dataframe.isna().sum().
+
+**Q10. What is missing value imputation?**
+
+Ans: Replacing missing observations with estimated or selected values.
+
+**Q11. What is mean imputation?**
+
+Ans: Replacing missing numerical values with the arithmetic mean of observed values.
+
+**Q12. What is median imputation?**
+
+Ans: Replacing missing numerical values with the median of observed values.
+
+**Q13. What is mode imputation?**
+
+Ans: Replacing missing values with the most frequently occurring value.
+
+**Q14. Which imputation method is more robust to outliers?**
+
+Ans: Median imputation is generally more robust than mean imputation.
+
+**Q15. Which method is commonly used for missing categorical values?**
+
+Ans: Mode imputation.
+
+**Q16. What is a duplicate record?**
+
+Ans: A record that repeats the same information as another record according to the selected duplicate criteria.
+
+**Q17. How do you identify duplicate rows using Pandas?**
+
+Ans: Using dataframe.duplicated().
+
+**Q18. How do you remove duplicate rows?**
+
+Ans: Using dataframe.drop_duplicates().
+
+**Q19. Why should duplicate records be removed?**
+
+Ans: Unintended duplicates can distort statistics and introduce bias.
+
+**Q20. What is data integration?**
+
+Ans: Combining data from multiple sources into a consistent dataset.
+
+**Q21. What is data transformation?**
+
+Ans: Converting data into a format or representation suitable for analysis.
+
+**Q22. What is data reduction?**
+
+Ans: Reducing the size or dimensionality of data while preserving useful information.
+
+**Q23. What is an outlier?**
+
+Ans: An observation that differs substantially from most other observations.
+
+**Q24. Are all outliers incorrect observations?**
+
+Ans: No. Some outliers represent valid and important events.
+
+**Q25. What are common outlier detection methods?**
+
+Ans: IQR, Z-score, Isolation Forest and Local Outlier Factor.
+
+**Q26. What is IQR?**
+
+Ans: Interquartile Range, calculated as Q3 minus Q1.
+
+**Q27. What is Q1?**
+
+Ans: The first quartile or 25th percentile.
+
+**Q28. What is Q3?**
+
+Ans: The third quartile or 75th percentile.
+
+**Q29. What is the lower IQR boundary?**
+
+Ans: Q1 - 1.5 * IQR.
+
+**Q30. What is the upper IQR boundary?**
+
+Ans: Q3 + 1.5 * IQR.
+
+**Q31. What is outlier clipping?**
+
+Ans: Restricting extreme values to selected lower and upper boundaries.
+
+**Q32. What is a box plot?**
+
+Ans: A statistical visualization showing the median, quartiles, whiskers and potential outliers.
+
+**Q33. What is feature scaling?**
+
+Ans: Transforming numerical features to comparable scales.
+
+**Q34. What is Min-Max normalization?**
+
+Ans: Scaling numerical values to a specified range, commonly zero to one.
+
+**Q35. What is the Min-Max normalization formula?**
+
+Ans: (X - X_min) / (X_max - X_min) for a nonconstant feature.
+
+**Q36. What is standardization?**
+
+Ans: Transforming values by subtracting the mean and dividing by the standard deviation.
+
+**Q37. What is the Z-score formula?**
+
+Ans: Z = (X - Mean) / Standard Deviation.
+
+**Q38. What is the mean of a standardized nonconstant feature?**
+
+Ans: Approximately zero for the data used to fit the scaler.
+
+**Q39. What is the population standard deviation of a standardized nonconstant feature?**
+
+Ans: Approximately one for the data used to fit the scaler.
+
+**Q40. Which Scikit-learn class performs Min-Max normalization?**
+
+Ans: MinMaxScaler.
+
+**Q41. Which Scikit-learn class performs standardization?**
+
+Ans: StandardScaler.
+
+**Q42. What is the difference between normalization and standardization?**
+
+Ans: Min-Max normalization maps values to a specified range, while standardization centers and scales values using their mean and standard deviation.
+
+**Q43. What is categorical data?**
+
+Ans: Data representing categories or groups rather than continuous numerical measurements.
+
+**Q44. What is nominal data?**
+
+Ans: Categorical data without an inherent ordering.
+
+**Q45. What is ordinal data?**
+
+Ans: Categorical data with a meaningful ordering.
+
+**Q46. What is label encoding?**
+
+Ans: Assigning integer labels to categories.
+
+**Q47. What is a limitation of integer encoding for nominal data?**
+
+Ans: It may introduce an artificial numerical ordering between unrelated categories.
+
+**Q48. What is one-hot encoding?**
+
+Ans: Representing categories using separate binary indicator columns.
+
+**Q49. Which Pandas function performs one-hot encoding?**
+
+Ans: pandas.get_dummies().
+
+**Q50. What is data discretization?**
+
+Ans: Converting continuous numerical values into discrete intervals or categories.
+
+**Q51. Which Pandas function is used for discretization in this experiment?**
+
+Ans: pandas.cut().
+
+**Q52. What is feature selection?**
+
+Ans: Selecting relevant input features for analysis or machine learning.
+
+**Q53. What is dimensionality reduction?**
+
+Ans: Reducing the number of feature dimensions while preserving useful information.
+
+**Q54. What is correlation?**
+
+Ans: A measure of statistical association between variables.
+
+**Q55. What is a correlation heatmap?**
+
+Ans: A color-coded visualization of pairwise correlation coefficients.
+
+**Q56. What is data leakage?**
+
+Ans: Using information during model training that would not legitimately be available when making predictions.
+
+**Q57. Why should scalers be fitted only on training data?**
+
+Ans: To prevent test data statistics from influencing the trained model.
+
+**Q58. Which dataset is used in this experiment?**
+
+Ans: A synthetic student dataset containing age, gender, department, marks and attendance information.
+
+**Q59. How many records remain after duplicate removal?**
+
+Ans: Fifteen records remain from the original sixteen records.
+
+**Q60. What is the main objective of this experiment?**
+
+Ans: To clean and transform raw data using missing value handling, duplicate removal, outlier treatment, normalization, standardization, encoding and discretization.
