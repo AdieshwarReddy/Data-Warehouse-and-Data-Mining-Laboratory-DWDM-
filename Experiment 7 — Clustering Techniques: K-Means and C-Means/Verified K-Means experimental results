@@ -1,0 +1,17 @@
+The core K-Means training and evaluation were executed using the standardized Iris dataset, 20 initializations and random state 42.
+Total observations150
+
+Selected clusters3
+
+Silhouette score0.4599
+
+Inertia139.8205
+
+
+Evaluation metrics
+Metric	K-Means, K = 3
+Inertia	139.820496
+Silhouette score	0.459948
+Adjusted Rand Index	0.620135
+Normalized Mutual Information	0.659487
+Total assigned observations	150
