@@ -1,0 +1,42 @@
+Consider an email containing the word Offer.
+Probability	Value
+P(Spam)	0.40
+P(Not Spam)	0.60
+P(Offer given Spam)	0.70
+P(Offer given Not Spam)	0.10
+
+Bayes' theorem:
+\[
+P(C|X)=\frac{P(X|C)P(C)}{P(X)}
+\]
+
+Calculate the evidence:
+\[
+P(Offer)=(0.7)(0.4)+(0.1)(0.6)
+\]
+
+\[
+P(Offer)=0.34
+\]
+
+Calculate posterior probabilities:
+\[
+P(Spam|Offer)=\frac{0.28}{0.34}=0.823529
+\]
+
+\[
+P(NotSpam|Offer)=\frac{0.06}{0.34}=0.176471
+\]
+
+Spam
+82.35%
+
+
+
+Not Spam
+17.65%
+
+
+
+
+Predicted class: Spam.
