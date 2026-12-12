@@ -1,0 +1,241 @@
+## Experiment 7: K-Means and Fuzzy C-Means Clustering
+
+**Q1. What is clustering?**
+
+Ans: An unsupervised learning technique that groups similar observations into clusters.
+
+**Q2. Is clustering supervised or unsupervised?**
+
+Ans: Unsupervised learning.
+
+**Q3. What is a cluster?**
+
+Ans: A group of observations having relatively similar characteristics.
+
+**Q4. What is the difference between classification and clustering?**
+
+Ans: Classification predicts predefined labels, whereas clustering discovers groups without using target labels during training.
+
+**Q5. What is K-Means clustering?**
+
+Ans: A partition-based algorithm that assigns observations to the nearest of K cluster centroids.
+
+**Q6. What does K represent in K-Means?**
+
+Ans: The number of clusters.
+
+**Q7. What is a centroid?**
+
+Ans: A representative center of a cluster.
+
+**Q8. How is a K-Means centroid calculated?**
+
+Ans: By calculating the arithmetic mean of the observations assigned to the cluster.
+
+**Q9. What is Euclidean distance?**
+
+Ans: The straight-line distance between two numerical observations.
+
+**Q10. What is the Euclidean distance formula?**
+
+Ans: Square root of the sum of squared differences between corresponding coordinates.
+
+**Q11. What is the objective of K-Means?**
+
+Ans: To minimize the sum of squared distances between observations and their assigned centroids.
+
+**Q12. What is inertia?**
+
+Ans: The within-cluster sum of squared distances from observations to their assigned centroids.
+
+**Q13. What are the main steps of K-Means?**
+
+Ans: Initialize centroids, assign observations, update centroids and repeat until convergence.
+
+**Q14. What is K-Means++?**
+
+Ans: A distance-based centroid initialization technique designed to improve initial centroid selection.
+
+**Q15. Does K-Means guarantee a globally optimal solution?**
+
+Ans: No. It can converge to a local optimum.
+
+**Q16. What is convergence in K-Means?**
+
+Ans: A condition where centroid changes or cluster assignments become sufficiently stable.
+
+**Q17. Why are multiple initializations used?**
+
+Ans: To reduce dependence on a single initialization and obtain a better objective value.
+
+**Q18. What is the elbow method?**
+
+Ans: A heuristic for selecting a cluster count by examining how inertia decreases as K increases.
+
+**Q19. Does the elbow method always produce a clear elbow?**
+
+Ans: No. Some datasets do not have a clearly identifiable elbow.
+
+**Q20. What is a silhouette score?**
+
+Ans: A measure of how well observations fit their assigned clusters relative to neighboring clusters.
+
+**Q21. What is the range of silhouette scores?**
+
+Ans: From -1 to +1.
+
+**Q22. What does a silhouette score close to one indicate?**
+
+Ans: Observations are generally well matched to their assigned clusters and separated from other clusters.
+
+**Q23. What does a negative silhouette coefficient indicate?**
+
+Ans: An observation may be closer on average to another cluster than its assigned cluster.
+
+**Q24. Why is the silhouette score undefined for a single cluster?**
+
+Ans: There is no alternative cluster with which to compare within-cluster distances.
+
+**Q25. What is hard clustering?**
+
+Ans: A clustering approach in which each observation belongs to one cluster.
+
+**Q26. What is soft clustering?**
+
+Ans: A clustering approach allowing observations to have membership in multiple clusters.
+
+**Q27. What is Fuzzy C-Means?**
+
+Ans: A soft clustering algorithm that uses membership degrees and membership-weighted centroids.
+
+**Q28. What is a membership value?**
+
+Ans: A numerical degree indicating the association of an observation with a cluster.
+
+**Q29. What is the range of fuzzy membership values?**
+
+Ans: Between zero and one.
+
+**Q30. What is the sum of membership values for one observation?**
+
+Ans: One.
+
+**Q31. Are fuzzy membership values necessarily calibrated probabilities?**
+
+Ans: No. They represent degrees of cluster membership.
+
+**Q32. What is a membership matrix?**
+
+Ans: A matrix containing the membership degree of every observation in every cluster.
+
+**Q33. What is the fuzziness parameter?**
+
+Ans: A parameter m controlling the softness of fuzzy cluster assignments.
+
+**Q34. What is the valid range of m in standard Fuzzy C-Means?**
+
+Ans: m must be greater than one.
+
+**Q35. What is a commonly used fuzziness parameter?**
+
+Ans: Two.
+
+**Q36. What happens as m approaches one?**
+
+Ans: Membership assignments generally become harder.
+
+**Q37. What happens when m increases?**
+
+Ans: Membership assignments generally become more diffuse.
+
+**Q38. How is a fuzzy centroid calculated?**
+
+Ans: Using a weighted mean of observations, with membership values raised to the power m as weights.
+
+**Q39. What is the objective of Fuzzy C-Means?**
+
+Ans: To minimize the membership-weighted sum of squared observation-centroid distances.
+
+**Q40. What is the Fuzzy Partition Coefficient?**
+
+Ans: A measure of fuzzy partition crispness calculated as the sum of squared memberships divided by the number of observations.
+
+**Q41. What is the range of FPC for C clusters?**
+
+Ans: From 1/C to 1.
+
+**Q42. Does a high FPC guarantee meaningful clusters?**
+
+Ans: No. It indicates crispness, not necessarily clustering quality or agreement with known classes.
+
+**Q43. How are hard labels obtained from fuzzy memberships?**
+
+Ans: By assigning each observation to the cluster with the highest membership value.
+
+**Q44. What is the difference between K-Means and Fuzzy C-Means centroids?**
+
+Ans: K-Means uses arithmetic means of assigned observations, while Fuzzy C-Means uses membership-weighted means.
+
+**Q45. Why is feature standardization important in clustering?**
+
+Ans: Features with larger numerical scales can otherwise dominate distance calculations.
+
+**Q46. What is StandardScaler?**
+
+Ans: A preprocessing technique that centers numerical features and scales them to unit variance when their variance is nonzero.
+
+**Q47. What is PCA?**
+
+Ans: Principal Component Analysis, a dimensionality reduction technique that identifies directions of maximum variance.
+
+**Q48. Why is PCA used in this experiment?**
+
+Ans: To visualize four-dimensional clustering results in two dimensions.
+
+**Q49. Are the clustering algorithms trained on the two PCA components in this experiment?**
+
+Ans: No. They are trained on all four standardized features.
+
+**Q50. What is the Adjusted Rand Index?**
+
+Ans: A metric measuring agreement between two partitions while adjusting for chance agreement.
+
+**Q51. What is Normalized Mutual Information?**
+
+Ans: A normalized measure of shared information between two partitions.
+
+**Q52. Which dataset is used in this experiment?**
+
+Ans: The Iris dataset.
+
+**Q53. How many observations and features are present in the Iris dataset?**
+
+Ans: 150 observations and four numerical features.
+
+**Q54. Are species labels used during clustering training?**
+
+Ans: No. They are used only for external evaluation.
+
+**Q55. What is the verified K-Means inertia for three clusters?**
+
+Ans: Approximately 139.820496.
+
+**Q56. What is the verified silhouette score for K-Means with three clusters?**
+
+Ans: Approximately 0.459948.
+
+**Q57. Which tested K value produces the highest silhouette score?**
+
+Ans: K = 2, with a silhouette score of approximately 0.581750.
+
+**Q58. Why are three clusters demonstrated despite K = 2 having a higher silhouette score?**
+
+Ans: To compare the clustering results with the three known Iris species.
+
+**Q59. What is the approximate time complexity of K-Means?**
+
+Ans: O(I * N * K * D) per initialization, where I is iterations, N is observations, K is clusters and D is features.
+
+**Q60. What is the main objective of this experiment?**
+
+Ans: To implement K-Means and Fuzzy C-Means and understand the differences between hard and soft clustering.
