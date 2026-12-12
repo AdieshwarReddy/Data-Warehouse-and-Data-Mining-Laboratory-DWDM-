@@ -1,0 +1,61 @@
+Apriori algorithm — dry run
+We will use the standard nine-transaction educational dataset.
+Transaction	Items
+T1	I1, I2, I5
+T2	I2, I4
+T3	I2, I3
+T4	I1, I2, I4
+T5	I1, I3
+T6	I2, I3
+T7	I1, I3
+T8	I1, I2, I3, I5
+T9	I1, I2, I3
+
+Minimum support count = 2
+
+Minimum confidence = 60%
+Step 1 — Candidate 1-itemsets (C1)
+Itemset	Support count	Frequent?
+I1	6	Yes
+I2	7	Yes
+I3	6	Yes
+I4	2	Yes
+I5	2	Yes
+
+All five items qualify for L1.
+Step 2 — Candidate 2-itemsets (C2)
+Itemset	Support count	Frequent?
+I1, I2	4	Yes
+I1, I3	4	Yes
+I1, I4	1	No
+I1, I5	2	Yes
+I2, I3	4	Yes
+I2, I4	2	Yes
+I2, I5	2	Yes
+I3, I4	0	No
+I3, I5	1	No
+I4, I5	0	No
+
+Six itemsets qualify for L2.
+Step 3 — Candidate 3-itemsets (C3)
+After joining and subset pruning:
+Itemset	Support count	Frequent?
+I1, I2, I3	2	Yes
+I1, I2, I5	2	Yes
+
+Both itemsets qualify for L3.
+Step 4 — Candidate 4-itemsets (C4)
+The join step generates:
+
+{I1, I2, I3, I5}
+
+However, its subset {I1, I3, I5} is not frequent.
+
+Therefore, the candidate is pruned, and the algorithm terminates.
+Final frequent itemsets
+Level	Frequent itemsets
+L1	5
+L2	6
+L3	2
+L4	0
+Total	13
