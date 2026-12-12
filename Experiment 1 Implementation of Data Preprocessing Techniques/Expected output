@@ -1,0 +1,14 @@
+Dataset Shape: (16, 7)
+
+Missing Values:
+
+Student_ID    0
+Name          0
+Age           1
+Gender        1
+Department    1
+Marks         1
+Attendance    1
+
+Total Missing Values: 5
+Duplicate Records: 1
