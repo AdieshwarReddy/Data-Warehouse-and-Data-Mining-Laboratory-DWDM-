@@ -1,0 +1,10 @@
+Open the terminal from the repository root.
+pip install -r requirements.txt
+
+cd 05_Decision_Tree_Classification
+
+python DecisionTreeClassification.py
+
+
+Alternatively, install the individual dependencies:
+pip install numpy pandas scikit-learn matplotlib seaborn
