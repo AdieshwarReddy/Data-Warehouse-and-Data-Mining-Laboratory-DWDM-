@@ -1,0 +1,241 @@
+## Experiment 4: Apriori Algorithm
+
+**Q1. What is the Apriori algorithm?**
+
+Ans: A frequent itemset mining algorithm used to discover frequently occurring combinations of items in transactional databases.
+
+**Q2. Who introduced the Apriori algorithm?**
+
+Ans: Rakesh Agrawal and Ramakrishnan Srikant.
+
+**Q3. When was Apriori introduced?**
+
+Ans: In 1994.
+
+**Q4. What is the main objective of Apriori?**
+
+Ans: To discover frequent itemsets and support association rule generation.
+
+**Q5. What is the Apriori principle?**
+
+Ans: Every nonempty subset of a frequent itemset must also be frequent.
+
+**Q6. What is the downward-closure property?**
+
+Ans: If an itemset is infrequent, none of its supersets can be frequent.
+
+**Q7. What is anti-monotonicity of support?**
+
+Ans: The support of an itemset cannot increase when additional items are included.
+
+**Q8. What is a candidate itemset?**
+
+Ans: A possible itemset considered for support evaluation.
+
+**Q9. What is a frequent itemset?**
+
+Ans: An itemset satisfying the minimum support threshold.
+
+**Q10. What is a K-itemset?**
+
+Ans: An itemset containing exactly K distinct items.
+
+**Q11. What does C1 represent?**
+
+Ans: The set of candidate 1-itemsets.
+
+**Q12. What does L1 represent?**
+
+Ans: The set of frequent 1-itemsets.
+
+**Q13. What does Ck represent?**
+
+Ans: The set of candidate K-itemsets.
+
+**Q14. What does Lk represent?**
+
+Ans: The set of frequent K-itemsets.
+
+**Q15. What is the join step?**
+
+Ans: Combining compatible frequent itemsets to generate larger candidate itemsets.
+
+**Q16. What is the prune step?**
+
+Ans: Eliminating candidates containing infrequent subsets.
+
+**Q17. Why is candidate pruning important?**
+
+Ans: It reduces unnecessary support calculations and computational overhead.
+
+**Q18. What is support count?**
+
+Ans: The number of transactions containing an itemset.
+
+**Q19. What is relative support?**
+
+Ans: Support count divided by the total number of transactions.
+
+**Q20. What is minimum support count?**
+
+Ans: The minimum number of transactions required for an itemset to qualify as frequent.
+
+**Q21. What happens when minimum support increases?**
+
+Ans: The number of frequent itemsets decreases or remains unchanged.
+
+**Q22. What happens when minimum support decreases?**
+
+Ans: More itemsets may become frequent, increasing computational requirements.
+
+**Q23. Does Apriori use a level-wise approach?**
+
+Ans: Yes. It discovers frequent itemsets in increasing order of size.
+
+**Q24. When does Apriori terminate?**
+
+Ans: When no additional frequent itemsets or valid candidates can be generated.
+
+**Q25. Is Apriori a supervised learning algorithm?**
+
+Ans: No. It is an unsupervised pattern mining algorithm.
+
+**Q26. What is an association rule?**
+
+Ans: An implication X -> Y representing a statistical relationship between disjoint itemsets.
+
+**Q27. What is confidence?**
+
+Ans: The proportion of transactions containing the antecedent that also contain the consequent.
+
+**Q28. What is the confidence formula?**
+
+Ans: Support(X union Y) / Support(X).
+
+**Q29. What is lift?**
+
+Ans: A measure comparing observed association with the expected association under independence.
+
+**Q30. What is the lift formula?**
+
+Ans: Confidence(X -> Y) / Support(Y).
+
+**Q31. What does lift greater than one indicate?**
+
+Ans: Positive association in the observed dataset.
+
+**Q32. What does lift equal to one indicate?**
+
+Ans: Observed joint support equals the independence baseline.
+
+**Q33. What does lift less than one indicate?**
+
+Ans: Negative association in the observed dataset.
+
+**Q34. Does 100 percent confidence guarantee future occurrence?**
+
+Ans: No. It only describes the observed transactions.
+
+**Q35. What is a maximal frequent itemset?**
+
+Ans: A frequent itemset having no frequent proper superset.
+
+**Q36. What is a closed frequent itemset?**
+
+Ans: A frequent itemset having no proper superset with the same support count.
+
+**Q37. Is every maximal frequent itemset closed?**
+
+Ans: Yes.
+
+**Q38. Is every closed frequent itemset maximal?**
+
+Ans: No. A closed itemset may have frequent supersets with lower support.
+
+**Q39. Why are maximal frequent itemsets useful?**
+
+Ans: They provide a compact representation of the largest frequent patterns.
+
+**Q40. Why are closed frequent itemsets useful?**
+
+Ans: They reduce redundant patterns while preserving support information.
+
+**Q41. What is the maximum number of nonempty itemsets for M items?**
+
+Ans: 2^M - 1.
+
+**Q42. What is the worst-case complexity of Apriori?**
+
+Ans: Exponential in the number of distinct items.
+
+**Q43. Why can Apriori be computationally expensive?**
+
+Ans: Because it can generate many candidates and repeatedly scan transactions.
+
+**Q44. What is FP-Growth?**
+
+Ans: A frequent pattern mining algorithm that uses an FP-tree to avoid explicit Apriori-style candidate generation.
+
+**Q45. What is the difference between Apriori and FP-Growth?**
+
+Ans: Apriori generates candidate itemsets explicitly, whereas FP-Growth mines patterns from a compressed tree structure.
+
+**Q46. What is ECLAT?**
+
+Ans: A frequent itemset mining algorithm using vertical transaction identifier sets and intersections.
+
+**Q47. Which Python data structure represents transactions in this experiment?**
+
+Ans: Sets.
+
+**Q48. Why is frozenset used for candidate itemsets?**
+
+Ans: Because frozenset is immutable and hashable, allowing it to be used as a dictionary key or set element.
+
+**Q49. What is the purpose of itertools.combinations?**
+
+Ans: To generate subsets of specified sizes for pruning and association rule generation.
+
+**Q50. Why is Fraction used in this implementation?**
+
+Ans: To perform exact rational comparisons for support and confidence calculations.
+
+**Q51. How many transactions are used in this experiment?**
+
+Ans: Nine transactions.
+
+**Q52. How many distinct items are present?**
+
+Ans: Five items.
+
+**Q53. What is the minimum support count?**
+
+Ans: Two transactions.
+
+**Q54. What is the minimum confidence?**
+
+Ans: 0.60 or 60 percent.
+
+**Q55. How many frequent itemsets are discovered?**
+
+Ans: Thirteen frequent itemsets.
+
+**Q56. How many frequent 2-itemsets are discovered?**
+
+Ans: Six frequent 2-itemsets.
+
+**Q57. How many frequent 3-itemsets are discovered?**
+
+Ans: Two frequent 3-itemsets.
+
+**Q58. How many maximal frequent itemsets are discovered?**
+
+Ans: Three maximal frequent itemsets.
+
+**Q59. How is the correctness of Apriori verified in this experiment?**
+
+Ans: By comparing its frequent itemsets and support counts against exhaustive enumeration.
+
+**Q60. What is the main objective of this experiment?**
+
+Ans: To implement Apriori from scratch and understand candidate generation, subset pruning, support counting and association rule generation.
